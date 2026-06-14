@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="bg-dark text-light" data-bs-theme="dark">
+    <nav class="navbar navbar-dark bg-dark border-bottom">
+        <div class="container">
+            <a class="navbar-brand" href="/index.html">Mi aplicación</a>
+
+            <ul class="nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="/index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/registro.html">Registro</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/login.html">Iniciar sesión</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="/administracion.html">Administración</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-administracion" class="container py-5">
+        <h1 class="mb-3">Panel de administración</h1>
+        <p class="text-secondary mb-4">
+            Desde esta sección se pueden consultar los usuarios registrados.
+        </p>
+
+        <div class="table-responsive">
+            <table class="table table-dark table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th>Usuario</th>
+                        <th>Rol</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="usersList">
+                    <tr>
+                        <td colspan="3" class="text-center">Cargando usuarios...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="/js/administracion.js" type="module"></script>
+</body>
+
+</html>
